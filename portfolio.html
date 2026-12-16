@@ -1098,6 +1098,7 @@
   /* TYPE PASS 17 Nov: contact first, larger index, clearer section heads and tile facts */
   .site-subtitle { margin-bottom: 1.4rem; }
   .nav-contact { margin-bottom: 1.8rem; }
+  .subtitle-row { display: flex; flex-wrap: wrap; align-items: baseline; column-gap: 2.2rem; }
   .nav-open { font-family: var(--font-mono); font-size: clamp(1.05rem, 1.5vh, 1.6rem); letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-light); margin-bottom: 0.9rem; }
   .nav-contact-links { display: flex; flex-wrap: wrap; gap: 0.9rem 2.2rem; }
   .nav-contact-links a { font-family: var(--font-mono); font-size: clamp(1.35rem, 2.1vh, 2.4rem); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink); border-bottom: 1px solid var(--ink); padding-bottom: 0.35rem; }
@@ -1182,14 +1183,15 @@
     <div>
       <h1 class="site-name" onclick="location.hash=''; showHome();">Valerie Jimenez</h1>
       <div class="site-role">Solutions Architect · AEC + AI + SI · Assoc. AIA</div>
-      <a href="#info" class="site-subtitle" onclick="showPage('info')">About / Resume &rarr;</a>
+      <div class="subtitle-row">
+        <a href="#info" class="site-subtitle" onclick="showPage('info')">About / Resume &rarr;</a>
+        <a href="mailto:nyc@vjimenez.io" class="site-subtitle">Email</a>
+      </div>
       <div class="nav-contact">
         <div class="nav-open">Open to Solutions Architect / AEC-tech roles</div>
         <div class="nav-contact-links">
-          <a href="mailto:nyc@vjimenez.io">Email</a>
           <a href="https://www.linkedin.com/in/valeriejimeneznyc" target="_blank" rel="noopener me">LinkedIn</a>
           <a href="https://github.com/GIGAVAL" target="_blank" rel="noopener me">GitHub</a>
-          <a href="/resume.pdf" target="_blank" rel="noopener">Resume (PDF) &darr;</a>
         </div>
       </div>
       <hr class="nav-divider">
