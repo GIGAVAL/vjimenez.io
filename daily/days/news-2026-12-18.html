@@ -1,0 +1,60 @@
+<!doctype html><html lang='en'><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>AI in Architecture Daily 2026-12-18</title><style>:root{--paper:#fff;--ink:#000;--g1:#9a9a9f;--rule:#eee;--red:#f30f0f;--mark:#ffff3d;--chip:#f4f4f5;color-scheme:light}
+:root:has(#dark:checked){--paper:#000;--ink:#f2f2f2;--g1:#85858a;--rule:#262626;--mark:#6b6b00;--chip:#1c1c1e;color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:14px/1.55 Helvetica,Arial,sans-serif;padding:28px 18px 72px;overflow-wrap:break-word}
+svg.mast{display:block;width:100%;height:auto;fill:var(--ink);font:900 190px Helvetica,"Arial Black",Arial,sans-serif;letter-spacing:-.04em}
+.tag{color:var(--red);font-weight:700;font-size:clamp(20px,2.6vw,32px);line-height:1.15;text-transform:uppercase;text-align:center;margin:26px 0 18px}
+.lede{max-width:640px;margin:0 auto;text-align:center;font-size:17px}
+.tabs{display:flex;justify-content:center;margin:36px 0 40px}
+.tabs div{display:flex;flex-wrap:wrap;justify-content:center;gap:2px;background:var(--chip);border-radius:6px;padding:3px}
+.tabs label,.tabs a{padding:8px 16px;border-radius:5px;font-size:11px;text-transform:uppercase;text-decoration:none;cursor:pointer;color:var(--ink)}
+.tabs input{position:absolute;opacity:0}
+.tabs label:has(:checked){background:var(--paper);box-shadow:0 1px 3px #0002}
+.tabs label:has(:focus-visible){outline:2px solid var(--red)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}
+.cols>div{padding:0 18px;border-left:1px solid var(--rule)}
+.cols>div:first-child{border-left:0;padding-left:0}.cols>div:last-child{padding-right:0}
+.one{max-width:680px;margin:0 auto}
+section{border-top:1px solid var(--rule);padding:22px 0 14px}
+h1,h2,h3{font-size:14px;line-height:1.4;margin:0;text-transform:uppercase}
+h1{font-size:20px;margin-bottom:12px}
+h3{margin-top:20px;font-size:12px}
+.sub{color:var(--g1);margin:0 0 18px}
+p{margin:8px 0}
+ul{list-style:none;margin:10px 0 0;padding:0}
+li{margin:0 0 18px}
+a{color:inherit;text-decoration:underline;text-underline-offset:2px;text-decoration-thickness:1px}
+li a{color:var(--g1)}
+li>a:first-child{color:var(--ink);font-weight:700;text-decoration:none}
+a.hi{background:var(--mark);color:var(--ink);text-decoration:none}
+a:hover,li a:hover{color:var(--red)}a:focus-visible{outline:2px solid var(--red)}
+.past li{margin:0 0 6px}.past a,.past li>a:first-child{color:var(--ink);font-weight:400}
+code,pre{font-family:ui-monospace,Menlo,monospace}pre{overflow:auto;border:1px solid var(--rule);padding:10px}
+.note,blockquote{color:var(--g1)}blockquote{margin:6px 0;padding-left:12px;border-left:1px solid var(--g1)}
+.tick{overflow:hidden;white-space:nowrap;border-block:1px solid var(--rule);padding:8px 0;margin:0 0 18px;font-size:12px}
+.tick div{display:inline-block;animation:tick 45s linear infinite}.tick:hover div{animation-play-state:paused}
+.tick span{margin-right:32px}.tick b{text-transform:uppercase}.tick .up{color:#0a8a3a}.tick .down{color:var(--red)}
+.tickn{font-size:11px;text-align:right;margin:-14px 0 18px}
+@keyframes tick{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.tick{white-space:normal}.tick div{animation:none}.tick .copy{display:none}}
+@media (max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}.cols>div{border-left:0;padding:0}}</style><svg class='mast' viewBox='0 0 1000 150' role='img' aria-label='AI Daily'><text x='0' y='142' textLength='1000' lengthAdjust='spacingAndGlyphs'>AI DAILY</text></svg><nav class='tabs'><div><label><input type='radio' name='mode' checked>Clear</label><label><input type='radio' name='mode' id='dark'>Dark</label><a href='https://pages.vjimenez.io/'>Pages</a></div></nav><main class='one'><p><a href='../index.html'>All issues</a></p><h1>AI in Architecture Daily, 18 December 2026</h1>
+<section id='bottom-line'><h2>Bottom line</h2>
+<p>Can the checker count every door on the floor plan? A high score on reading labels tells you surprisingly little about that question.</p>
+</section><section id='drawing-review'><h2>Drawing review</h2>
+<p>In AECV-Bench, researchers asked models to count objects on 120 floor plans. They also tested how well the models answered 192 questions about drawings.</p>
+<p>The best text-reading results reached 95% accuracy. For doors and windows, models often returned the exact count on only 40% to 55% of plans. An error of one door and an error of ten both fail that test.</p>
+<p><a href="https://arxiv.org/abs/2601.04819" target="_blank" rel="noopener">Read the AECV-Bench preprint</a> by Aleksei Kondratenko and colleagues, 8 January 2026.</p>
+</section><section id='permit-review'><h2>Permit review</h2>
+<p>Seattle ran the same residential applications through a screening tool and a staff review. The city reported 87% accuracy for completeness checks and 92% for design compliance checks.</p>
+<p>Those percentages describe individual checks. They cannot tell an applicant the odds of winning approval. The city modeled the time savings, so the pilot leaves a practical question open. How many days did applicants actually save after rollout?</p>
+<p><a href="https://buildingconnections.seattle.gov/2026/06/17/can-ai-speed-construction-permitting-in-seattle-what-we-learned-from-testing-automated-application-screening/" target="_blank" rel="noopener">Read Seattle’s account of the pilot</a>, 17 June 2026.</p>
+</section><section id='try-it-on-a-drawing'><h2>Try it on a drawing</h2>
+<p>Choose a sheet with paired doors and a demolition overlay. Decide whether to count openings or leaves. Mark each opening by hand, then ask the checker for a marked copy. Compare locations before comparing totals. One missed opening and one duplicate can give you a perfect total.</p>
+</section><section id='december-research'><h2>December research</h2>
+<p>Two journal records from Crossref. These links identify the papers. The results have not been independently checked.</p>
+<ul>
+<li><a href="https://doi.org/10.3390/buildings16244938" target="_blank" rel="noopener">Aschieri on moving site investigation data into a BIM workflow</a>, Buildings, 10 December 2026.</li>
+<li><a href="https://doi.org/10.21608/jer.2026.544335.1233" target="_blank" rel="noopener">Ahmed on estimating water demand from floor plans</a>, Journal of Engineering Research, 4 December 2026.</li>
+</ul>
+</section><section id='search-notes'><h2>Search notes</h2>
+<p>The drawing and permit reviews are two earlier studies revisited on 18 December. Neither is a new announcement. The studies measure different tasks, so their percentages cannot rank the tools against each other.</p></section></main>
